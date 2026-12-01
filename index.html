@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Midnight Goose — Case File #0001</title>
+  <meta name="description" content="Classified: the mysterious park goose rumoured to steal golf balls at dawn. Report your sightings. Trust no waterfowl." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="hero-tape"></div>
+    <p class="hero-kicker">CASE FILE #0001 · CLASSIFIED · EYES ONLY</p>
+    <h1 class="hero-headline">
+      THE MIDNIGHT<br>
+      <span class="stamped">GOOSE</span>
+    </h1>
+    <p class="hero-sub">They said it was a rumour. They said geese don't organise.
+      They were wrong — and every golf ball in this park knows it.</p>
+    <div class="hero-badge">
+      <span class="redacted">SUBJECT</span> HONK-NOMNOM · <span class="redacted">STATUS</span> AT LARGE
+    </div>
+    <div class="scroll-cue" aria-hidden="true">▼ EVIDENCE BELOW ▼</div>
+  </header>
+
+  <!-- ============ CONSPIRACY BOARD ============ -->
+  <main>
+    <section class="board-section">
+      <h2 class="section-title"><span class="pin"></span> THE CONSPIRACY BOARD</h2>
+      <p class="section-note">Suspects, accomplices and persons of interest. Red string verified by two independent cranks.</p>
+      <div class="board" role="img" aria-label="Corkboard with suspect cards connected by red string">
+        <div class="string-wrap" aria-hidden="true">
+          <div class="string s1"></div>
+          <div class="string s2"></div>
+          <div class="string s3"></div>
+          <div class="string s4"></div>
+          <div class="string s5"></div>
+          <div class="string s6"></div>
+        </div>
+
+        <article class="card card-a">
+          <div class="pushpin"></div>
+          <h3>THE GOOSE</h3>
+          <p class="card-alias">a.k.a. "The Honkfather"</p>
+          <div class="photo photo-goose"></div>
+          <p>Nine feet tall (allegedly). Present at every dawn. Owns zero golf clubs yet possesses 4,000 golf balls (unverified, but who's asking?).</p>
+          <p class="card-tag">PRIME SUSPECT</p>
+        </article>
+
+        <article class="card card-b">
+          <div class="pushpin"></div>
+          <h3>THE BAGPIPER</h3>
+          <p class="card-alias">a.k.a. "Dawn Practice"</p>
+          <div class="photo photo-piper"></div>
+          <p>Appears at 5:47 AM daily. Claims to practise the bagpipes. Bagpipes have never been heard. What IS he covering up?</p>
+          <p class="card-tag">LOOKOUT?</p>
+        </article>
+
+        <article class="card card-c">
+          <div class="pushpin"></div>
+          <h3>THE GREENKEEPER</h3>
+          <p class="card-alias">a.k.a. "Walter H."</p>
+          <div class="photo photo-green"></div>
+          <p>Replaced 300 golf balls this season. Has not ordered a single replacement. Where does he think they go? <em>He doesn't ask.</em></p>
+          <p class="card-tag">INSIDE JOB?</p>
+        </article>
+
+        <article class="card card-d">
+          <div class="pushpin"></div>
+          <h3>THE DUCK</h3>
+          <p class="card-alias">a.k.a. "Bread Beneficiary"</p>
+          <div class="photo photo-duck"></div>
+          <p>Knows something. Refuses to comment in anything but duck. Has a lawyer (also a duck). Feeding schedule suspiciously regular.</p>
+          <p class="card-tag">WITNESS</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ TIMELINE ============ -->
+    <section class="timeline-section">
+      <h2 class="section-title"><span class="pin"></span> CONSPIRACY TIMELINE</h2>
+      <ol class="timeline">
+        <li><strong>04:58</strong> — First honk. The pond goes silent. Witnesses report "the feeling of being watched by bread intentions." </li>
+        <li><strong>05:12</strong> — Golf balls stop being where golf balls were.</li>
+        <li><strong>05:47</strong> — The Bagpiper arrives. Plays nothing. Sees nothing. Knows <em>somethings</em>.</li>
+        <li><strong>05:55</strong> — The Goose departs the premises. Waddles. Innocently. Suspiciously.</li>
+        <li><strong>06:00</strong> — Joggers arrive. No one ever asks the goose anything. <span class="redacted-inline">BECAUSE IT KNOWS</span></li>
+      </ol>
+    </section>
+
+    <!-- ============ SIGHTINGS FORM ============ -->
+    <section class="form-section">
+      <h2 class="section-title"><span class="pin"></span> FILE A SIGHTING REPORT</h2>
+      <p class="section-note">All reports go directly into a drawer marked <strong>DRAWER</strong>. Do not approach the suspect. Do not feed the suspect (it has bread).</p>
+      <form id="sighting-form" class="report-form" novalidate>
+        <div class="field">
+          <label for="who">Your alias</label>
+          <input type="text" id="who" name="who" placeholder="e.g. Concerned Citizen #12" required>
+        </div>
+        <div class="field">
+          <label for="when">Time of sighting</label>
+          <input type="time" id="when" name="when" value="04:58">
+        </div>
+        <div class="field">
+          <label for="whattimeofday">Was it dawn?</label>
+          <select id="whattimeofday" name="whattimeofday">
+            <option>Yes, obviously</option>
+            <option>No (report reviewed. rejected.)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="balls">Golf balls missing (est.)</label>
+          <input type="number" id="balls" name="balls" min="0" max="9999" value="3">
+        </div>
+        <div class="field field-wide">
+          <label for="story">What did you witness?</label>
+          <textarea id="story" name="story" rows="4" placeholder="Describe the honk. Use adjectives. Use ALL of them." required></textarea>
+        </div>
+        <div class="field field-wide checkbox-row">
+          <label><input type="checkbox" id="vow" checked> I solemnly swear I have not been bribed with bread.</label>
+        </div>
+        <button type="submit" class="cta">🔒 TRANSMIT CLASSIFIED REPORT</button>
+        <p class="form-reply" id="form-reply" role="status" aria-live="polite"></p>
+      </form>
+      <p class="dossier-note" id="dossier-note"></p>
+    </section>
+
+    <!-- ============ COUNTER ============ -->
+    <section class="counter-section">
+      <h2 class="section-title"><span class="pin"></span> PATRIOTIC VISITOR COUNTER</h2>
+      <p class="counter" id="counter">0000000000</p>
+      <p class="counter-sub">Unique visitors since this morning*<br>
+        <small>*<em>unique</em> as defined by the Goose. The Goose counts fast. The Goose counts <strong>everyone</strong>.</small></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>THE MIDNIGHT GOOSE · Unsolved Division · No geese were interviewed in the making of this site, none of them cooperate.</p>
+    <p class="fineprint">© <span id="year"></span> The Dawn Watch Committee. Evidence chain of custody: the goose was seen near it.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
